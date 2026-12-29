@@ -2,7 +2,7 @@
 
 The eight planets up close: what they are, where they are tonight, and what you’d weigh there.
 
-**Live:** https://LIVE
+**Live:** https://planets-snowy-theta.vercel.app
 
 ## What it does
 

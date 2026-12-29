@@ -53,8 +53,8 @@ export type Database = {
           overview_source: string;
           structure_source: string;
           surface_source: string;
-          day_hours?: never;
-          year_days?: never;
+          day_hours?: number;
+          year_days?: number;
         };
         Update: {
           slug?: string;
@@ -79,8 +79,8 @@ export type Database = {
           overview_source?: string;
           structure_source?: string;
           surface_source?: string;
-          day_hours?: never;
-          year_days?: never;
+          day_hours?: number;
+          year_days?: number;
         };
         Relationships: [];
       };
