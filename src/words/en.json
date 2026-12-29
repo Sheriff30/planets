@@ -1,0 +1,185 @@
+{
+  "site": {
+    "name": "The Planets",
+    "description": "The eight planets: what they are made of, where they are tonight, and what you would weigh there.",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme",
+    "menu": "Menu",
+    "main": "Main menu",
+    "line": "eight worlds, up close"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "save": "Save"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "guest": "Guest",
+    "signOut": "Sign out",
+    "quiz": "Quiz and scores"
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back.",
+      "forgot": "Forgot your password?",
+      "new": "New here?"
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "hint": "At least 8 characters.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check your email for a link to confirm your account."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account with that address, a link is on its way.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password"
+    }
+  },
+  "errors": {
+    "required": "This can’t be empty.",
+    "email": "Enter a valid email address.",
+    "long": "That’s too long.",
+    "shortPassword": "Use at least 8 characters.",
+    "longPassword": "Use 72 characters at most.",
+    "weakPassword": "That password is too easy to guess. Try a longer one.",
+    "credentials": "The email or password is incorrect.",
+    "takenEmail": "There is already an account with this address.",
+    "expiredLink": "That link has expired or was already used. Ask for a new one.",
+    "connection": "That didn’t go through. Try again in a moment.",
+    "page": "Something went wrong",
+    "pageText": "It’s on our side. Try again in a moment.",
+    "tooMany": "That’s thirty rounds in an hour. Rest your eyes for a while."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "nav": {
+    "planets": "Planets",
+    "sky": "Tonight",
+    "you": "You, out there",
+    "quiz": "Quiz"
+  },
+  "views": {
+    "overview": "Overview",
+    "structure": "Internal structure",
+    "surface": "Surface geology",
+    "short": {
+      "overview": "Overview",
+      "structure": "Structure",
+      "surface": "Surface"
+    },
+    "phone": "{name}, in three parts",
+    "desk": "{name}, in three parts",
+    "source": "Source :",
+    "wikipedia": "Wikipedia",
+    "title": "{name}: {view}"
+  },
+  "facts": {
+    "rotation": "Rotation time",
+    "revolution": "Revolution time",
+    "radius": "Radius",
+    "temperature": "Average temp.",
+    "days": "{value} days",
+    "hours": "{value} hours",
+    "years": "{value} years",
+    "km": "{value} km"
+  },
+  "sky": {
+    "title": "Where they are",
+    "text": "The eight planets as they stand today, seen from above. Run the days, or pick one from 1800 to 2050. Distances from the Sun are squeezed so that Neptune fits.",
+    "map": "The solar system on {date}",
+    "play": "Run the days",
+    "pause": "Stop",
+    "date": "The day shown",
+    "slide": "Ten years back, ten years on",
+    "speed": "How fast",
+    "each": {
+      "7": "Week / s",
+      "30": "Month / s",
+      "365": "Year / s"
+    },
+    "today": "Today",
+    "here": "You are here",
+    "home": "Right under your feet.",
+    "millions": "{value} million km",
+    "minutes": "less than a minute | a minute | {count} minutes",
+    "hours": "{value} hours",
+    "away": "{distance} from here. Its light left it {light} ago.",
+    "closest": "It comes closest on {date}: {distance}.",
+    "go": "Show me that day",
+    "about": "More about {name}"
+  },
+  "you": {
+    "title": "You, out there",
+    "text": "What the scales would say on each planet, how high you’d jump, and how old you’d be if its years were yours. What you type stays on this page.",
+    "weight": "Your weight, in kilos",
+    "born": "The day you were born",
+    "weightWrong": "A weight between 1 and 699.",
+    "bornWrong": "A day between 1900 and today.",
+    "kilos": "{value} kg",
+    "jump": "You’d jump {value} m",
+    "age": "{value} years old",
+    "next": "Next birthday: {date}"
+  },
+  "quiz": {
+    "title": "Quiz",
+    "text": "How well do you know the neighbours? Ten questions, fifteen seconds each.",
+    "ready": "Ready?",
+    "rules": "A right answer is worth 50 points, and up to 50 more if you’re quick. Nobody gets the same ten twice. You don’t need an account.",
+    "start": "Start",
+    "at": "{n} of {of}",
+    "picture": "A close look at the ground of one of the planets",
+    "next": "Next",
+    "right": "Right! {points} points.",
+    "wrong": "Not quite. It was {name}.",
+    "late": "Time’s up. It was {name}.",
+    "total": "nothing so far | one point so far | {count} so far",
+    "soFar": "{right} right of {of}",
+    "points": "No points | One point | {count} points",
+    "great": "{right} right out of {of}. You’ve been out there before.",
+    "good": "{right} right out of {of}. Not bad for an Earthling.",
+    "again": "{right} right out of {of}. Have a look round the planets, and come back.",
+    "name": "Your name, for the board",
+    "nameHint": "Only your best round shows.",
+    "sign": "Put me on the board",
+    "signed": "You’re on the board.",
+    "replay": "Play again",
+    "board": "Best rounds",
+    "empty": "Nobody yet. The top is free.",
+    "of": "{right} of 10 right",
+    "kinds": {
+      "biggest": "Which is the biggest?",
+      "smallest": "Which is the smallest?",
+      "shortest-day": "Which has the shortest day?",
+      "longest-day": "Which takes the longest to turn once?",
+      "longest-year": "Which has the longest year?",
+      "hottest": "Which is the hottest, on average?",
+      "coldest": "Which is the coldest, on average?",
+      "heaviest": "Where would you weigh the most?",
+      "lightest": "Where would you weigh the least?",
+      "surface": "Whose ground is this?"
+    }
+  },
+  "footer": {
+    "sources": "Texts from Wikipedia, positions from JPL’s elements."
+  }
+}

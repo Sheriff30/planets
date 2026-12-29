@@ -1,0 +1,214 @@
+@theme inline {
+  --color-white: #ffffff;
+}
+
+/* Spartan sits high in its line; the Arabic face doesn't. */
+@utility label {
+  font-weight: 700;
+  text-transform: uppercase;
+
+  [dir='rtl'] & {
+    font-size: 0.8125rem;
+    letter-spacing: 0;
+  }
+}
+
+/* The width of a page's content: the design's 1110, less on smaller screens. */
+@utility frame {
+  width: min(100% - 3rem, 69.375rem);
+  margin-inline: auto;
+
+  @media (width >= 48rem) {
+    width: min(100% - 5rem, 69.375rem);
+  }
+}
+
+/* The sky behind every page. It breathes, slowly. */
+.stars {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url('/planets/stars.svg') 50% -8.375rem / 95.75rem auto repeat;
+
+  @media (width < 48rem) {
+    background-position: 50% -5.75rem;
+    background-size: 63.125rem auto;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .stars {
+    animation: breathe 7s ease-in-out infinite alternate;
+  }
+}
+@keyframes breathe {
+  to {
+    opacity: 0.55;
+  }
+}
+.light .stars,
+:root:not(.dark) .stars {
+  filter: invert(1);
+}
+
+.burger {
+  display: block;
+  width: 24px;
+  height: 17px;
+  background:
+    linear-gradient(currentColor 0 0) 0 0 / 100% 3px,
+    linear-gradient(currentColor 0 0) 0 50% / 100% 3px,
+    linear-gradient(currentColor 0 0) 0 100% / 100% 3px;
+  background-repeat: no-repeat;
+}
+
+/* A planet's page, at the design's three sizes. */
+.planet-place {
+  display: grid;
+  place-items: center;
+  height: 19rem;
+}
+.planet {
+  position: relative;
+  width: var(--phone);
+}
+.planet-body {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.planet-pin {
+  position: absolute;
+  top: calc(50% + 28px);
+  left: 50%;
+  width: 82px;
+  translate: -50% 0;
+}
+.planet-text {
+  padding-inline: 1.5rem;
+}
+.planet-facts {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1.75rem 1.5rem 2.9375rem;
+}
+
+@media (width >= 48rem) {
+  .planet-page {
+    display: grid;
+    grid-template: 'planet planet' 29rem 'text views' auto 'facts facts' auto / 1fr 17.5625rem;
+    column-gap: 4.3125rem;
+    width: min(100% - 5rem, 43rem);
+    margin-inline: auto;
+    padding-bottom: 2.25rem;
+  }
+  .planet-place {
+    grid-area: planet;
+    height: 30rem;
+  }
+  .planet {
+    width: var(--tablet);
+  }
+  .planet-pin {
+    top: calc(50% + 52px);
+    width: 123px;
+  }
+  .planet-text {
+    grid-area: text;
+    padding: 0;
+  }
+  .planet-views {
+    grid-area: views;
+    align-self: start;
+    margin-top: 3.5rem;
+  }
+  .planet-facts {
+    grid-area: facts;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.625rem;
+    padding: 1.6875rem 0 0;
+
+    & > div {
+      height: 5.5rem;
+    }
+  }
+}
+
+@media (width >= 64rem) {
+  .planet-page {
+    grid-template: 'planet text' auto 'planet views' auto 'facts facts' auto / 1fr 21.875rem;
+    column-gap: 0;
+    width: min(100% - 4rem, 69.375rem);
+    padding: 7.9375rem 0 3.5rem;
+  }
+  .planet-place {
+    align-self: start;
+    height: 32.625rem;
+    padding-inline-end: 8.125rem;
+  }
+  .planet {
+    width: min(var(--desk), 58vw);
+  }
+  .planet-pin {
+    top: calc(50% + 81px);
+    width: 163px;
+  }
+  .planet-views {
+    margin-top: 2.5rem;
+  }
+  .planet-facts {
+    gap: 1.875rem;
+    padding-top: 5.375rem;
+
+    & > div {
+      height: 8rem;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .planet-body {
+    animation: arrive 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .planet-pin {
+    transform-origin: 50% 0;
+    animation: drop 0.5s 0.1s cubic-bezier(0.3, 1.4, 0.5, 1) backwards;
+  }
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    scale: 0.86;
+  }
+}
+@keyframes drop {
+  from {
+    opacity: 0;
+    scale: 0.4;
+  }
+}
+
+.map-name {
+  stroke: var(--canvas);
+  stroke-width: 5px;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  font-size: 15px;
+  font-weight: 700;
+
+  @media (width < 48rem) {
+    font-size: 26px;
+  }
+}
+
+/* What is left of a question's time. It says something, so it runs for everybody. */
+.clock {
+  animation: run-out linear forwards;
+}
+.clock.stopped {
+  animation-play-state: paused;
+}
+@keyframes run-out {
+  to {
+    transform: scaleX(0);
+  }
+}
